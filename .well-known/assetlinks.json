@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.skg990304hash.salesmap",
+        "sha256_cert_fingerprints": ["65:34:2F:5A:C7:8F:D8:B7:18:5B:08:01:10:D9:27:9D:D7:18:5F:24:9F:93:1A:69:33:F7:E7:5F:8D:59:9E:B0"]
+      }
+    }]
